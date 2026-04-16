@@ -4,11 +4,12 @@ description:
     "including instant messaging and group chat."
 
 third_party {
-  url {
-    type: GIT
-    value: "https://github.com/igniterealtime/Smack"
+  identifier {
+    type: "Git"
+    value: "https://github.com/igniterealtime/Smack.git"
+    version: "0ca22f22a9853701ed973e762ef2debd4abf5fa1"
+    closest_version: "4.4.8"
   }
-  version: "4.4.8"
   last_upgrade_date { year: 2025 month: 5 day: 21 }
   license_type: NOTICE
 }
