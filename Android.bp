@@ -56,6 +56,10 @@ java_library {
     errorprone: {
         javacflags: ["-Xep:ReturnValueIgnored:OFF"],
     },
+    compile_data: [
+        // files in smack-core are symlinks to these files.
+        "NOTICE",
+    ],
 }
 
 java_library {
@@ -76,6 +80,14 @@ java_library {
     ],
     sdk_version: "current",
     visibility: ["//vendor:__subpackages__"],
+    compile_data: [
+        // files in smack-android are symlinks to these files.
+        "smack-core/src/main/java/org/jivesoftware/smack/package-info.java",
+        "smack-core/src/main/java/org/jivesoftware/smack/util/package-info.java",
+        "smack-core/src/main/java/org/jivesoftware/smack/util/stringencoder/package-info.java",
+        "smack-debug/src/main/java/org/jivesoftware/smackx/debugger/package-info.java",
+        "smack-extensions/src/main/java/org/jivesoftware/smackx/package-info.java",
+    ],
 }
 
 java_library {
@@ -139,6 +151,11 @@ java_library {
     ],
     sdk_version: "current",
     visibility: ["//vendor:__subpackages__"],
+    compile_data: [
+        // files in smack-resolver-minidns are symlinks to these files.
+        "smack-core/src/main/java/org/jivesoftware/smack/util/dns/package-info.java",
+        "smack-core/src/main/java/org/jivesoftware/smack/util/package-info.java",
+    ],
 }
 
 java_library {
